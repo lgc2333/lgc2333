@@ -5,7 +5,7 @@
 I'm a 19-year-old programming hobbyist from China.  
 My nickname can be pronounced as `Large Cookie`.
 
-<!-- **Available for hiring**, please reach me via email. -->
+**Since GitHub has discontinued the feature where creating a new repository automatically subscribes you to watch it, I might not notice issues or PRs you open. Just in case, please @ me when you create them!**
 
 [![More About Me](https://img.shields.io/badge/More_About_Me-9bccfa?style=for-the-badge)](https://lgck.cc/about)
 
